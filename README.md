@@ -102,12 +102,6 @@ code/
 - Google Colab links for instant run (no setup needed)
 - Real data, real APIs, real production patterns
 
-## Companion Platform
-
-🌐 **[ai.evo-study.com](https://ai.evo-study.com)** — interactive exercises, live data dashboards, community
-
-📘 **[evo-study.com](https://evo-study.com)** — full education platform (courses, mentoring, career support)
-
 ## Author
 
 **Ilya Emelianov** — Software Developer (Python & C++), Moscow School of Programming graduate with distinction. Winner of the XXXIII International Space Olympiad in Physics. First Place at Yandex Corporation Capstone Defense. Has worked with NASA and Yandex on production systems. Currently applying to MIT, NYU Abu Dhabi, Georgia Tech.

@@ -31,4 +31,4 @@ The gap between "most novel" and "most buildable" is the gap between statistical
 
 ---
 
-*Share your results: [ai.evo-study.com](https://ai.evo-study.com)*
+*Share your results in the community discussion.*
