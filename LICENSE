@@ -1,0 +1,15 @@
+COPYRIGHT NOTICE
+
+© 2026 Ilya Emelianov. All rights reserved.
+
+This repository contains two types of content with different licensing terms:
+
+1. BOOK TEXT AND CONTENT (all .md files except code/, README.md, and LICENSE files):
+   All rights reserved. No part of the book text, chapter content, tables, 
+   or editorial material may be reproduced, distributed, or transmitted in 
+   any form without prior written permission from the author.
+
+2. CODE EXAMPLES (files in the code/ directory):
+   Released under the MIT License. See LICENSE-CODE for details.
+
+For permissions, contact: info@ilyaemelianov.com
