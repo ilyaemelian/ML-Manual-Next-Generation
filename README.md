@@ -113,9 +113,17 @@ code/
 📖 **Part I complete** (7 chapters) | **Part II in progress** (Ch. 8 done)
 🎯 Amazon Kindle + Print — **Spring 2026**
 
+## Related Publications
+
+| Title | Type | DOI | Link |
+|---|---|---|---|
+| *Competition ML vs. Production ML: A Systematic Gap Analysis* | Preprint | `10.5281/zenodo.18721926` | [doi.org/10.5281/zenodo.18721926](https://doi.org/10.5281/zenodo.18721926) |
+| *Cognitive Inequality in the Age of Generative AI: Who Benefits and Who Falls Behind* | Preprint | `10.5281/zenodo.18746412` | [doi.org/10.5281/zenodo.18746412](https://doi.org/10.5281/zenodo.18746412) |
+
 ## Related
 
 📕 Book 1: [AI, Cognitive Inequality, and the Illusion of Progress](https://github.com/ilyaemelian/AI-Cognitive-Inequality)
+🧭 Profile and ORCID: [github.com/ilyaemelian](https://github.com/ilyaemelian) | [0009-0006-7981-5748](https://orcid.org/0009-0006-7981-5748)
 
 ---
 
